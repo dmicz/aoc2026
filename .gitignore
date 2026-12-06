@@ -1,0 +1,6 @@
+# build output
+*.o
+day*p1
+day*p2
+
+in*.txt
